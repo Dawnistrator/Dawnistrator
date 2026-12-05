@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210">
+  <defs>
+    <pattern id="dots-CH.03-dark" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#27272A" />
+    </pattern>
+    <clipPath id="card-clip-CH.03-dark">
+      <rect x="2" y="2" width="430" height="200" />
+    </clipPath>
+  </defs>
+  <rect x="7" y="7" width="430" height="200" fill="#FFFFFF" />
+  <rect x="2" y="2" width="430" height="200" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="2.5" />
+  <g clip-path="url(#card-clip-CH.03-dark)">
+    <polygon points="315,2 432,2 432,125 365,2" fill="url(#dots-CH.03-dark)" opacity="0.65" />
+    <line x1="350" y1="2" x2="432" y2="84" stroke="#27272A" stroke-width="1" />
+    <line x1="370" y1="2" x2="432" y2="64" stroke="#27272A" stroke-width="1" />
+  </g>
+  <polygon points="338,14 418,14 418,40 328,40" fill="#FFFFFF" />
+  <text x="375" y="31" text-anchor="middle" fill="#0A0A0C" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1">CH.03</text>
+
+  <text x="22" y="31" fill="#A1A1AA" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="1.2">INPUT OVERLAY STUDIO</text>
+  <text x="22" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.8">DAWNSTREAMKIT</text>
+  <line x1="22" y1="78" x2="318" y2="78" stroke="#FFFFFF" stroke-width="2" />
+
+  <text x="22" y="106" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Open-source 104-key OBS &amp; Streamlabs overlay</text>
+  <text x="22" y="126" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">studio with zip pack export &amp; Raw Input bridge.</text>
+
+  <line x1="22" y1="154" x2="412" y2="154" stroke="#27272A" stroke-width="1.2" />
+  <text x="22" y="180" fill="#A1A1AA" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="0.6">JAVASCRIPT · PYTHON · OBS · STREAMLABS</text>
+  <text x="412" y="180" text-anchor="end" fill="#FFFFFF" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700">OPEN &gt;</text>
+</svg>
