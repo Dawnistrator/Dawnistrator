@@ -23,30 +23,16 @@
   <img src="assets/sec-live-light.svg" width="100%" alt="Panel 01: Live Signal" />
 </picture>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <p><sub><strong>DISCORD PRESENCE · LANYARD</strong></sub></p>
-      <a href="https://discord.com/users/871735712662315018">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.cnrad.dev/api/871735712662315018?theme=dark&amp;bg=0A0A0C&amp;borderRadius=0px&amp;showDisplayName=true&amp;hideDiscrim=true&amp;hideSpotify=true&amp;idleMessage=Standby+in+the+panel" />
-          <source media="(prefers-color-scheme: light)" srcset="https://lanyard.cnrad.dev/api/871735712662315018?theme=light&amp;bg=FFFFFF&amp;borderRadius=0px&amp;showDisplayName=true&amp;hideDiscrim=true&amp;hideSpotify=true&amp;idleMessage=Standby+in+the+panel" />
-          <img src="https://lanyard.cnrad.dev/api/871735712662315018?theme=light&amp;bg=FFFFFF&amp;borderRadius=0px&amp;showDisplayName=true&amp;hideDiscrim=true&amp;hideSpotify=true&amp;idleMessage=Standby+in+the+panel" width="100%" alt="Discord Presence via Lanyard" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <p><sub><strong>NOW PLAYING · SPOTIFY</strong></sub></p>
-      <a href="https://open.spotify.com">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.cnrad.dev/api/871735712662315018?theme=dark&amp;bg=0A0A0C&amp;borderRadius=0px&amp;hideProfile=true&amp;hideActivity=true&amp;idleMessage=No+track+playing+right+now" />
-          <source media="(prefers-color-scheme: light)" srcset="https://lanyard.cnrad.dev/api/871735712662315018?theme=light&amp;bg=FFFFFF&amp;borderRadius=0px&amp;hideProfile=true&amp;hideActivity=true&amp;idleMessage=No+track+playing+right+now" />
-          <img src="https://lanyard.cnrad.dev/api/871735712662315018?theme=light&amp;bg=FFFFFF&amp;borderRadius=0px&amp;hideProfile=true&amp;hideActivity=true&amp;idleMessage=No+track+playing+right+now" width="100%" alt="Spotify Now Playing via Lanyard" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://discord.com/users/871735712662315018">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.cnrad.dev/api/871735712662315018?theme=dark&amp;bg=0A0A0C&amp;borderRadius=0px&amp;showDisplayName=true&amp;hideDiscrim=true&amp;idleMessage=Standby+in+the+panel" />
+      <source media="(prefers-color-scheme: light)" srcset="https://lanyard.cnrad.dev/api/871735712662315018?theme=light&amp;bg=F4F4F5&amp;borderRadius=0px&amp;showDisplayName=true&amp;hideDiscrim=true&amp;idleMessage=Standby+in+the+panel" />
+      <img src="https://lanyard.cnrad.dev/api/871735712662315018?theme=light&amp;bg=F4F4F5&amp;borderRadius=0px&amp;showDisplayName=true&amp;hideDiscrim=true&amp;idleMessage=Standby+in+the+panel" width="480" alt="Discord Presence &amp; Spotify Now Playing via Lanyard" />
+    </picture>
+  </a>
+</p>
+<p><sub><a href="https://discord.com/users/871735712662315018">Discord Profile</a> · <a href="https://open.spotify.com">Spotify</a> · Live via <a href="https://github.com/Phineas/lanyard">Lanyard</a></sub></p>
 
 <br />
 
