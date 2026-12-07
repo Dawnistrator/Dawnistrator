@@ -119,7 +119,7 @@
 <p>
   <a href="https://dawnverse.my.id"><img src="https://img.shields.io/badge/DWNVRS-dawnverse.my.id-27272A?style=flat-square&labelColor=0A0A0C" alt="DWNVRS Website" /></a>
   <a href="https://instagram.com/dawnistrator"><img src="https://img.shields.io/badge/INSTAGRAM-@dawnistrator-27272A?style=flat-square&logo=instagram&logoColor=FFFFFF&labelColor=0A0A0C" alt="Instagram" /></a>
-  <a href="https://x.com/eerrixc"><img src="https://img.shields.io/badge/X-@eerrixc-27272A?style=flat-square&logo=x&logoColor=FFFFFF&labelColor=0A0A0C" alt="X" /></a>
+  <a href="https://www.threads.com/@dawnistrator"><img src="https://img.shields.io/badge/THREADS-@dawnistrator-27272A?style=flat-square&logo=threads&logoColor=FFFFFF&labelColor=0A0A0C" alt="Threads" /></a>
   <a href="https://discord.com/users/871735712662315018"><img src="https://img.shields.io/badge/DISCORD-Dawn-27272A?style=flat-square&logo=discord&logoColor=FFFFFF&labelColor=0A0A0C" alt="Discord" /></a>
 </p>
 
