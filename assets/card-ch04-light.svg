@@ -17,14 +17,14 @@
   <polygon points="338,14 418,14 418,40 328,40" fill="#0A0A0C" />
   <text x="375" y="31" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1">CH.04</text>
 
-  <text x="22" y="31" fill="#52525B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="1.2">PORTFOLIO &amp; CASE STUDIES</text>
-  <text x="22" y="64" fill="#0A0A0C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.8">DWNVRS</text>
+  <text x="22" y="31" fill="#52525B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="1.2">DESKTOP SPOTIFY CLIENT</text>
+  <text x="22" y="64" fill="#0A0A0C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.8">LUNATIFY</text>
   <line x1="22" y1="78" x2="318" y2="78" stroke="#0A0A0C" stroke-width="2" />
 
-  <text x="22" y="106" fill="#0A0A0C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Personal portfolio hub built with Material 3</text>
-  <text x="22" y="126" fill="#0A0A0C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">dark tokens, case studies &amp; Supabase admin.</text>
+  <text x="22" y="106" fill="#0A0A0C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Pure-Rust &amp; Slint Windows Spotify music client</text>
+  <text x="22" y="126" fill="#0A0A0C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">with synced karaoke lyrics, WASAPI &amp; 6 themes.</text>
 
   <line x1="22" y1="154" x2="412" y2="154" stroke="#D4D4D8" stroke-width="1.2" />
-  <text x="22" y="180" fill="#52525B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="0.6">ASTRO · TYPESCRIPT · TAILWIND v4 · SUPABASE</text>
+  <text x="22" y="180" fill="#52525B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="0.6">RUST · SLINT · LIBRESPOT · WASAPI</text>
   <text x="412" y="180" text-anchor="end" fill="#0A0A0C" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700">OPEN &gt;</text>
 </svg>

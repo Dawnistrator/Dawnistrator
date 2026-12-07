@@ -77,14 +77,14 @@
       <p><sub><a href="https://github.com/Dawnistrator/DAWNSTREAMKIT">Repository</a> · <a href="https://dawnistrator.github.io/DAWNSTREAMKIT/">Live Studio</a> · <a href="https://github.com/Dawnistrator/DAWNSTREAMKIT/releases">Releases</a></sub></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Dawnistrator/dwnvrs">
+      <a href="https://github.com/Dawnistrator/Lunatify">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-ch04-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/card-ch04-light.svg" />
-          <img src="assets/card-ch04-light.svg" width="100%" alt="CH.04 DWNVRS" />
+          <img src="assets/card-ch04-light.svg" width="100%" alt="CH.04 Lunatify" />
         </picture>
       </a>
-      <p><sub><a href="https://github.com/Dawnistrator/dwnvrs">Repository</a> · <a href="https://dawnverse.my.id">Live Site</a></sub></p>
+      <p><sub><a href="https://github.com/Dawnistrator/Lunatify">Repository</a> · <a href="https://github.com/Dawnistrator/Lunatify/releases">Releases</a> · <a href="https://github.com/Dawnistrator/Lunatify#visual-tour">Visual Tour</a></sub></p>
     </td>
   </tr>
 </table>
