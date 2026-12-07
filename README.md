@@ -106,11 +106,6 @@
 | **Web & UI** | `TypeScript` · `Astro` · `React` · `Next.js` · `Tailwind CSS` |
 | **Data & Tooling** | `Supabase` · `PostgreSQL` · `Python` · `Git` · `GitHub Actions` · `Vercel` |
 
-**Current Arc:**
-- Refining low-latency Windows audio routing, Voice FX, and plugin hosting in **[Lunamix](https://github.com/Dawnistrator/Lunamix)**.
-- Expanding offline Hi-Res playback across Android and Windows desktop in **[Lunaria](https://github.com/Dawnistrator/Lunaria)**.
-- Maintaining **[DAWNSTREAMKIT](https://github.com/Dawnistrator/DAWNSTREAMKIT)** and SHA-256 verified releases on **[DWNVRSDL](https://dawnverse.web.id)**.
-
 <br />
 
 <div align="center">
