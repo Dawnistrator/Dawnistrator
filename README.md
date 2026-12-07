@@ -94,7 +94,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-loadout-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/sec-loadout-light.svg" />
-  <img src="assets/sec-loadout-light.svg" width="100%" alt="Panel 03: Character Loadout and Current Arc" />
+  <img src="assets/sec-loadout-light.svg" width="100%" alt="Panel 03: Character Loadout" />
 </picture>
 
 </div>
